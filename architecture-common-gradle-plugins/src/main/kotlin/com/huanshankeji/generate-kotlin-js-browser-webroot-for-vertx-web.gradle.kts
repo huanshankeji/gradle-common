@@ -42,6 +42,10 @@ private val syncJsBrowserDistributionToResourcesWebroot = tasks.register<Sync>("
     })
 }
 
-sourceSets.named("main").configure {
-    resources.srcDir(files(browserDistributionResourcesDirectory).builtBy(syncJsBrowserDistributionToResourcesWebroot))
+pluginManager.withPlugin("java-base") {
+    sourceSets.configureEach {
+        if (name == SourceSet.MAIN_SOURCE_SET_NAME) {
+            resources.srcDir(files(browserDistributionResourcesDirectory).builtBy(syncJsBrowserDistributionToResourcesWebroot))
+        }
+    }
 }
