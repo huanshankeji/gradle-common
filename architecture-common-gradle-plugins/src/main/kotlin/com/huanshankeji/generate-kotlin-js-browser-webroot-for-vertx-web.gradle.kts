@@ -26,7 +26,6 @@ private val jsBrowserDistribution = extension.webFrontendProjectPath.flatMap {
                 if (extension.production.get()) ":jsBrowserProductionWebpack" else ":jsBrowserDevelopmentWebpack"
     ) as KotlinWebpack
 }*/
-private val browserDistributionResourcesDirectory = layout.buildDirectory.dir("browserDistributionResources")
 
 private val syncJsBrowserDistributionToResourcesWebroot = tasks.register<Sync>("syncJsBrowserDistributionToResourcesWebroot") {
     val distributionIncludes = extension.includes
@@ -36,16 +35,16 @@ private val syncJsBrowserDistributionToResourcesWebroot = tasks.register<Sync>("
             //if (extension.production.get())
             include(distributionIncludes.getOrElse(emptyList()))
         }
-    })
-    into(browserDistributionResourcesDirectory.zip(extension.webRoot.orElse("webroot")) { directory, webRoot ->
-        directory.dir(webRoot)
-    })
+    }) {
+        into(extension.webRoot.orElse("webroot"))
+    }
+    into(layout.buildDirectory.dir("browserDistributionResources"))
 }
 
 pluginManager.withPlugin("java-base") {
     sourceSets.configureEach {
         if (name == SourceSet.MAIN_SOURCE_SET_NAME) {
-            resources.srcDir(files(browserDistributionResourcesDirectory).builtBy(syncJsBrowserDistributionToResourcesWebroot))
+            resources.srcDir(syncJsBrowserDistributionToResourcesWebroot)
         }
     }
 }
