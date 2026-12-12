@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Replace deferred benchmark and JS webroot configuration with providers and container callbacks (#59). JVM benchmark conventions now create `benchmarks` immediately; **breaking:** replace `kotlinxBenchmarkConventions.sourceSetType` with `configureKotlinxBenchmarkJvm(SourceSetType.Main)` (instead of applying the JVM benchmark convention plugin) when benchmarking `main`.
 - **Breaking:** build-logic module overhaul: nested `kotlin-common/` with shared `gradle-library` modules; `kotlin-common` subprojects use concatenated project names (CPN); updated published artifact coordinates
 - Adapt this changelog to [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 1.1.0 (#73)
 - Update Gradle to 9.9.1 and replace deprecated Kotlin DSL container delegates with explicit lookups and task registration
@@ -28,6 +29,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `com.huanshankeji.default-material-web-frontend-conventions` (no longer used or needed)
 - Project-receiver GitHub Packages / GitLab package-registry Maven helpers in `com.huanshankeji` (use `com.huanshankeji.github.packages.maven` / `com.huanshankeji.gitlab.packageregistry.maven`)
 - Separate per-artifact changelogs ([PLUGINS_CHANGELOG.md](PLUGINS_CHANGELOG.md), [COMMON_GRADLE_DEPENDENCIES_CHANGELOG.md](COMMON_GRADLE_DEPENDENCIES_CHANGELOG.md)); use this file going forward
+
+### Fixed
+
+- Changing `generateKotlinJsResources.webRoot` now removes the previous webroot from packaged resources without requiring a clean build (#59).
 
 ### Team (for Huanshankeji's own team)
 
