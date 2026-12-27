@@ -76,7 +76,8 @@ fun MavenRepositoryHandlerContext.githubPackagesSingleProjectOpenSourceConventio
     }
 
 
-// made private now as these APIs don't really simplify configuration now
+// made private now as these APIs don't really simplify configuration now and are not used
+// Please leave these private helpers alone unless a change is necessary.
 
 private data class RepositoryNameAndModuleRegex(val githubRepositoryName: String, val moduleRegex: String) {
     companion object {
@@ -91,6 +92,6 @@ private fun RepositoryHandler.githubPackagesMultiProjectOpenSourceConventionMave
     githubOwner: String,
     repositoryNameAndModuleRegexes: List<RepositoryNameAndModuleRegex>,
 ) {
-    for ((moduleRegex, repository) in repositoryNameAndModuleRegexes)
-        githubPackagesSingleProjectOpenSourceConventionMavenRepositories(groupRegex, moduleRegex, githubOwner, repository)
+    for ((repository, moduleRegex) in repositoryNameAndModuleRegexes)
+        githubPackagesSingleProjectOpenSourceConventionMavenRepositories(githubOwner, repository, groupRegex, moduleRegex)
 }
