@@ -1,0 +1,36 @@
+kotlin-common/gradle-library/api/kotlin-common-gradle-library.api
+  s_3d84e1e58fea3e::t_a291f1f584e255 129-132
+kotlin-common/gradle-library/src/test/kotlin/com/huanshankeji/gitversioning/RepositoryTest.kt
+  s_3d84e1e58fea3e::t_db0b5e99953f8d 1-34,36-41
+  s_3d84e1e58fea3e::t_38ee12f63b5745 35
+kotlin-common/gradle-library/src/main/kotlin/com/huanshankeji/gitversioning/Repository.kt
+  s_3d84e1e58fea3e::t_ca1b9a7ab8139e 9-14,17,39-47,50-51,56-57,66-71,78-80
+kotlin-common/gradle-library/src/main/kotlin/com/huanshankeji/gitversioning/ConventionVersionRegexes.kt
+  s_3d84e1e58fea3e::t_5349f735e39e12 8-9
+kotlin-common/gradle-library/src/main/kotlin/com/huanshankeji/gitversioning/githubpackages/Repository.kt
+  s_3d84e1e58fea3e::t_cd788444872cc8 14-15
+kotlin-common/gradle-library/src/main/kotlin/com/huanshankeji/gitversioning/gitlabpackageregistry/Repository.kt
+  s_3d84e1e58fea3e::t_ae67364315a4dc 16-17
+kotlin-common/gradle-library/src/main/kotlin/com/huanshankeji/gitversioning/opensourceconvention/Repository.kt
+  s_3d84e1e58fea3e::t_c2cc510b352711 5,11-14,16,24-26
+kotlin-common/gradle-library/src/main/kotlin/com/huanshankeji/gitversioning/opensourceconvention/githubpackages/Repository.kt
+  s_3d84e1e58fea3e::t_e579138cebcb46 15-16
+kotlin-common/gradle-library/src/main/kotlin/com/huanshankeji/gitversioning/opensourceconvention/gitlabpackageregistry/Repository.kt
+  s_3d84e1e58fea3e::t_2f8b0571ec5b30 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d9eedfee1bfc40f7966ac5d8e216f87ffe611aef",
+  "prompts": {},
+  "sessions": {
+    "s_3d84e1e58fea3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac6b-8a50-75f3-b83e-98124315f039",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Yongshun Ye <shreckye@gmail.com>"
+    }
+  }
+}
