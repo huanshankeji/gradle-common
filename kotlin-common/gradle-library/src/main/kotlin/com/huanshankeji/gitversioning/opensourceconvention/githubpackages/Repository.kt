@@ -12,7 +12,8 @@ import org.gradle.api.provider.ProviderFactory
 import java.net.URI
 
 /**
- * Maven local: SNAPSHOT + `*-dev-commit-*`; GitHub: `*-dev-commit-*`; Maven Central: releases.
+ * For modules selected by [filterConfig], Gradle checks Maven local before GitHub Packages
+ * for clean dev commits. Snapshots use only Maven local and releases use only Maven Central.
  */
 context(providers: ProviderFactory, _: (path: Any) -> URI)
 fun RepositoryHandler.githubPackagesSingleProjectOpenSourceConventionMavenRepositories(

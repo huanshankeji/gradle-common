@@ -2,16 +2,18 @@ package com.huanshankeji.gitversioning.opensourceconvention
 
 import com.huanshankeji.GradleCommonExperimentalApi
 import com.huanshankeji.gitversioning.ConventionVersionRegexes
-import com.huanshankeji.gitversioning.conventionMavenRepositories
+import com.huanshankeji.gitversioning.configureConventionMavenExclusiveContentByVersion
 import org.gradle.api.artifacts.dsl.RepositoryHandler
 import org.gradle.api.artifacts.repositories.InclusiveRepositoryContentDescriptor
 import org.gradle.api.artifacts.repositories.MavenArtifactRepository
 
 /**
- * Maven local: SNAPSHOT + `*-dev-commit-*`; [devMavenRepository]: `*-dev-commit-*`; Maven Central: releases.
- * This function can be used for both single-project repositories and multi-project repositories.
+ * Registers Maven local, the repository created by [devMavenRepository], and Maven Central in that order.
+ * For modules selected by [filterConfig], Gradle looks up clean dev commits in Maven local first,
+ * then in the development registry.
+ * Snapshots use only Maven local and releases use only Maven Central.
  *
- * @see conventionMavenRepositories
+ * @see configureConventionMavenExclusiveContentByVersion
  */
 @GradleCommonExperimentalApi
 fun RepositoryHandler.openSourceConventionMavenRepositories(
@@ -19,7 +21,9 @@ fun RepositoryHandler.openSourceConventionMavenRepositories(
     versionRegexes: ConventionVersionRegexes = ConventionVersionRegexes(),
     filterConfig: InclusiveRepositoryContentDescriptor.(versionRegex: String) -> Unit,
 ) =
-    conventionMavenRepositories(devMavenRepository(), mavenCentral(), versionRegexes, filterConfig)
+    configureConventionMavenExclusiveContentByVersion(
+        mavenLocal(), devMavenRepository(), mavenCentral(), versionRegexes, filterConfig
+    )
 
 @GradleCommonExperimentalApi
 fun RepositoryHandler.openSourceConventionMavenRepositories(

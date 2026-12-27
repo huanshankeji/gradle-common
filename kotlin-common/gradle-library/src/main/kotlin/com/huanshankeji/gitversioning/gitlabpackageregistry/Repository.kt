@@ -13,9 +13,8 @@ import java.net.URI
 
 
 /**
- * Exclusive mavenLocal + GitLab project endpoint for modules filtered by [filterConfig].
- * Maven local: SNAPSHOT + `*-dev-commit-*`; GitLab package registry: clean `*-dev-commit-*` + releases.
- * No Maven Central.
+ * For modules selected by [filterConfig], Gradle checks Maven local before GitLab Package Registry
+ * for clean dev commits. Snapshots use only Maven local and releases use only GitLab Package Registry.
  *
  * @param projectIdOrProjectPath See [RepositoryHandler.gitlabPackageRegistryProjectLevelEndpointMavenRepository].
  */
