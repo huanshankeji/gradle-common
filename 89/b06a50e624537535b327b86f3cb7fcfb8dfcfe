@@ -1,0 +1,22 @@
+architecture-common-gradle-plugins/src/main/kotlin/com/huanshankeji/jvm/native/osandarch/OsAndArch.kt
+  s_3d84e1e58fea3e::t_952244df5fe552 25
+  s_3d84e1e58fea3e::t_4cdff87304bb9b 26-28,40
+CHANGELOG.md
+  s_3d84e1e58fea3e::t_12d53295943e74 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "89b06a50e624537535b327b86f3cb7fcfb8dfcfe",
+  "prompts": {},
+  "sessions": {
+    "s_3d84e1e58fea3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac6b-8a50-75f3-b83e-98124315f039",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Yongshun Ye <shreckye@gmail.com>"
+    }
+  }
+}
