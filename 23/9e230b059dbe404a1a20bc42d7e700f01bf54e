@@ -1,0 +1,19 @@
+.github/workflows/dokka-gh-pages.yml
+  s_3d84e1e58fea3e::t_972f8975c76fed 11-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "239e230b059dbe404a1a20bc42d7e700f01bf54e",
+  "prompts": {},
+  "sessions": {
+    "s_3d84e1e58fea3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac6b-8a50-75f3-b83e-98124315f039",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Yongshun Ye <shreckye@gmail.com>"
+    }
+  }
+}
