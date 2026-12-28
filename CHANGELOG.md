@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Remove `iosX64` and Wasm JS from the display name and description of `com.huanshankeji.kotlin-multiplatform-conventional-targets`. The plugin did not enable either target.
+
 ### Added
 
 - `com.huanshankeji.web-frontend-conventions` (renamed from `com.huanshankeji.default-web-frontend-conventions`; `conventions` already implies the default)
