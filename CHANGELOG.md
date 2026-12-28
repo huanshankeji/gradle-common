@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Remove `iosX64` and Wasm JS from the display name and description of `com.huanshankeji.kotlin-multiplatform-conventional-targets`. The plugin did not enable either target.
+- Fix `getCurrentOsAndArch()` reporting the operating system instead of the unsupported CPU architecture.
 
 ### Added
 
