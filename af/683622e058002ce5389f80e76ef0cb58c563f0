@@ -1,0 +1,20 @@
+kotlin-common/project-gradle-plugins/src/main/kotlin/com/huanshankeji/GenerateKotlinSources.kt
+  s_3d84e1e58fea3e::t_ab874e89f52af1 15-16
+  s_3d84e1e58fea3e::t_d36b19cd14c541 14,17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "af683622e058002ce5389f80e76ef0cb58c563f0",
+  "prompts": {},
+  "sessions": {
+    "s_3d84e1e58fea3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac6b-8a50-75f3-b83e-98124315f039",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Yongshun Ye <shreckye@gmail.com>"
+    }
+  }
+}
